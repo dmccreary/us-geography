@@ -1,4 +1,4 @@
-/* US Population Density Map Stylesheet */
+/* US Population Density Stylesheet */
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -23,42 +23,115 @@ h2 {
 
 #map {
     width: 100%;
-    height: 320px;
+    height: 300px;
 }
 
 .info {
-    padding: 8px 12px;
+    padding: 10px 14px;
     font-size: 13px;
     background: rgba(255, 255, 255, 0.95);
     box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
     border-radius: 5px;
-    max-width: 220px;
+    max-width: 250px;
 }
 
 .info h4 {
-    margin: 0 0 6px;
-    color: #333;
-    font-size: 15px;
-    border-bottom: 2px solid #31a354;
+    margin: 0 0 8px;
+    color: #C62828;
+    font-size: 16px;
+    border-bottom: 2px solid #EF5350;
     padding-bottom: 4px;
 }
 
 .info p {
     color: #555;
     font-size: 12px;
-    margin: 3px 0;
+    margin: 4px 0;
+    line-height: 1.4;
 }
 
-.info .value {
+.info .stat { font-weight: bold; color: #333; }
+
+.controls-container {
+    background: white;
+    padding: 8px 15px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    border-top: 1px solid #ddd;
+}
+
+.control-btn {
+    padding: 6px 14px;
+    font-size: 12px;
+    border: 2px solid #C62828;
+    background: white;
+    color: #C62828;
+    border-radius: 4px;
+    cursor: pointer;
     font-weight: bold;
-    color: #006837;
-    font-size: 18px;
+    transition: all 0.2s;
 }
 
-.info .rank {
-    color: #888;
-    font-size: 11px;
+.control-btn:hover, .control-btn.active {
+    background: #C62828;
+    color: white;
 }
+
+.quiz-panel {
+    background: #FFEBEE;
+    padding: 12px;
+    text-align: center;
+    border-top: 1px solid #ddd;
+}
+
+.quiz-panel.hidden { display: none; }
+
+.quiz-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.quiz-progress { font-size: 12px; font-weight: bold; color: #C62828; }
+.stars-display { display: flex; gap: 4px; }
+
+.gold-star {
+    font-size: 18px;
+    color: gold;
+    opacity: 0;
+    transform: scale(0);
+    transition: all 0.3s;
+}
+
+.gold-star.animated { opacity: 1; transform: scale(1); }
+
+.quiz-question { font-size: 14px; font-weight: bold; margin-bottom: 10px; }
+
+.quiz-options {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.quiz-option {
+    padding: 8px 16px;
+    font-size: 12px;
+    border: 2px solid #ccc;
+    background: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.quiz-option:hover { border-color: #C62828; }
+.quiz-option.correct { border-color: forestgreen; background: #e8f5e9; }
+.quiz-option.incorrect { border-color: crimson; background: #ffebee; }
+
+.quiz-feedback { margin-top: 10px; font-size: 13px; font-weight: bold; }
+.quiz-feedback.correct { color: forestgreen; }
+.quiz-feedback.incorrect { color: crimson; }
 
 .legend-container {
     background: white;
@@ -67,34 +140,29 @@ h2 {
     border-top: 1px solid #ddd;
 }
 
-.legend-title {
-    font-size: 12px;
-    font-weight: bold;
-    color: #333;
-    margin-bottom: 6px;
-}
+.legend-title { font-size: 12px; font-weight: bold; margin-bottom: 6px; }
 
 .legend-scale {
     display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 4px 12px;
-}
-
-.legend-item {
-    display: flex;
+    flex-direction: column;
     align-items: center;
-    font-size: 10px;
-    color: #555;
+    gap: 4px;
 }
 
-.legend-item i {
-    width: 18px;
+.legend-bar {
+    width: 200px;
     height: 12px;
-    margin-right: 4px;
-    display: inline-block;
+    background: linear-gradient(to right, #FFF3E0, #FFCC80, #FF9800, #E65100, #B71C1C);
     border-radius: 2px;
-    border: 1px solid #ccc;
+    border: 1px solid #666;
+}
+
+.legend-labels {
+    display: flex;
+    justify-content: space-between;
+    width: 200px;
+    font-size: 9px;
+    color: #666;
 }
 
 .hover-instruction {
@@ -105,9 +173,18 @@ h2 {
     font-style: italic;
 }
 
-@media (max-width: 600px) {
-    #map { height: 280px; }
-    .info { max-width: 180px; font-size: 11px; }
-    .legend-scale { gap: 3px 8px; }
-    .legend-item { font-size: 9px; }
+.celebration-container {
+    position: fixed; top: 0; left: 0;
+    width: 100%; height: 100%;
+    pointer-events: none; z-index: 9999;
+}
+
+.exploding-star {
+    position: absolute;
+    animation: explode 1.5s ease-out forwards;
+}
+
+@keyframes explode {
+    0% { transform: scale(0); opacity: 1; }
+    100% { transform: scale(0.5) translateY(-100px); opacity: 0; }
 }

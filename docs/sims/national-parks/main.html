@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Parks Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>US National Parks</h2>
+    <div class="subtitle">Explore America's natural treasures</div>
+
+    <div id="map"></div>
+
+    <div class="controls-container">
+        <button id="quizBtn" class="control-btn">Quiz Me!</button>
+        <button id="resetBtn" class="control-btn">Reset View</button>
+    </div>
+
+    <div id="quizPanel" class="quiz-panel hidden">
+        <div class="quiz-header">
+            <div class="quiz-progress" id="quizProgress">Question 1 of 6</div>
+            <div class="stars-display" id="starsDisplay"></div>
+        </div>
+        <div class="quiz-question" id="quizQuestion"></div>
+        <div class="quiz-options" id="quizOptions"></div>
+        <div class="quiz-feedback" id="quizFeedback"></div>
+    </div>
+
+    <div class="legend-container">
+        <div class="legend-title">Park Types</div>
+        <div class="legend-items">
+            <div class="legend-item"><span class="park-icon">🏔️</span> Mountains</div>
+            <div class="legend-item"><span class="park-icon">🏜️</span> Canyons/Desert</div>
+            <div class="legend-item"><span class="park-icon">🌲</span> Forests</div>
+            <div class="legend-item"><span class="park-icon">🌊</span> Coastal</div>
+            <div class="legend-item"><span class="park-icon">🌋</span> Volcanic</div>
+        </div>
+    </div>
+
+    <div class="hover-instruction">Click on a park to learn about it</div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
