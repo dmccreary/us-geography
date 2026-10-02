@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Midwest and Southern States using Leaflet</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="central-states-data.js"></script>
+    <script src="central-states.js"></script>
+</head>
+<body>
+    <main>
+        <h2>Midwest and Southern States</h2>
+        <div class="subtitle">From the Great Lakes to the Gulf of Mexico</div>
+
+        <div class="stage">
+            <div id="map"></div>
+            <div class="side-panel">
+                <div class="side-title">Compare Two States</div>
+                <div class="state-card card-a" id="cardA"></div>
+                <div class="state-card card-b" id="cardB"></div>
+                <div class="compare-box" id="compareBox"></div>
+            </div>
+        </div>
+
+        <div class="controls-container">
+            <span class="control-label">Color states by:</span>
+            <button id="regionBtn" class="control-btn active">Regions</button>
+            <button id="farmBtn" class="control-btn">Farming</button>
+            <span class="control-divider"></span>
+            <button id="riversBtn" class="control-btn active">Major Rivers</button>
+            <button id="resetBtn" class="control-btn">Reset</button>
+        </div>
+
+        <div class="legend-container">
+            <div class="legend-items" id="legendItems"></div>
+        </div>
+
+        <div class="hover-instruction">Hover over a state to see its name. Click two states to compare them.</div>
+    </main>
+    <br/>
+    <a href=".">Back to Lesson Plan</a>
+</body>
+</html>

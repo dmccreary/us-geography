@@ -1,0 +1,67 @@
+{
+  "title": "Midwest and Southern States",
+  "creator": "Dan McCreary",
+  "subject": ["Geography", "US Regions", "Midwest", "South", "Rivers", "Agriculture"],
+  "description": "Interactive map of 20 Midwest and Southern states. Students switch between region, farming, and river views and compare any two states side by side to see what they share and how they differ.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "gradeLevel": ["3", "4", "5", "6"],
+    "subjectArea": "Geography",
+    "topic": "Midwest and Southern States",
+    "learningObjectives": [
+      "Locate the Midwest and Southern states on a map",
+      "Compare the region, farming, and waterways of two states",
+      "Distinguish Midwest states from Southern states",
+      "Explain how the Great Lakes, the Mississippi River, and the Gulf of Mexico connect the two regions"
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerbs": ["locate", "compare", "distinguish"],
+    "difficulty": "Beginner",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Can find the Midwest and the South on a United States map"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "Leaflet",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 600
+    },
+    "responsive": true,
+    "dependencies": ["Leaflet 1.9.4", "Natural Earth 110m state boundaries (GeoJSON)"],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "search": {
+    "visualizationType": ["map"],
+    "keywords": ["Midwest", "South", "states", "Mississippi River", "Missouri River", "Ohio River", "Great Lakes", "Gulf of Mexico", "farming", "Corn Belt", "compare states"]
+  },
+  "pedagogical": {
+    "bloomsTaxonomy": ["Analyze"],
+    "pattern": "comparison tool",
+    "teachingStrategy": "Guided comparison with map layers. Students pick two states and read what is the same and what is different.",
+    "keyQuestions": [
+      "Which waterway connects these two states?",
+      "How is farming different in the Midwest and the South?",
+      "Which states touch the Great Lakes, and which touch the Gulf of Mexico?"
+    ],
+    "commonMisconceptions": [
+      "Every state grows only one crop. The Farming view shows one well-known product group per state, but real states grow many crops.",
+      "The Midwest and the South are not connected. The Mississippi River links both regions."
+    ],
+    "assessmentOpportunities": [
+      "Student states one similarity and one difference between two chosen states",
+      "Student traces the Mississippi River and names the states it touches"
+    ]
+  },
+  "chapter": "07-states-midwest-southwest"
+}
