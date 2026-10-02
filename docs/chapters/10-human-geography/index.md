@@ -290,7 +290,7 @@ Phoenix is known for:
 
 #### Diagram: Major US Cities
 
-<iframe src="../../sims/major-cities/main.html" width="100%" height="500px" scrolling="no" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
+<iframe src="../../sims/major-cities/main.html" width="100%" height="676px" scrolling="no" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
 
 <details markdown="1">
 <summary>Major US Cities Interactive Map

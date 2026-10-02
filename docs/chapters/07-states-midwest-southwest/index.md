@@ -293,7 +293,7 @@ We'll explore specific Southwest states in Chapter 8 and Chapter 9.
 
 #### Diagram: Midwest and Southern States
 
-<iframe src="../../sims/central-states/main.html" width="100%" height="500px" scrolling="no" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
+<iframe src="../../sims/central-states/main.html" width="100%" height="602px" scrolling="no" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
 
 <details markdown="1">
 <summary>Central US States Interactive Map

@@ -184,7 +184,7 @@ The state also has rich Native American heritage, including the Lakota Sioux nat
 
 #### Diagram: Remaining States
 
-<iframe src="../../sims/remaining-states/main.html" width="100%" height="500px" scrolling="no" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
+<iframe src="../../sims/remaining-states/main.html" width="100%" height="642px" scrolling="no" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
 
 <details markdown="1">
 <summary>US States Completion Map
@@ -296,7 +296,7 @@ Some state borders are surprising:
 
 #### Diagram: State Borders
 
-<iframe src="../../sims/state-borders/main.html" width="100%" height="500px" scrolling="no" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
+<iframe src="../../sims/state-borders/main.html" width="100%" height="642px" scrolling="no" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
 
 <details markdown="1">
 <summary>State Borders Interactive Map

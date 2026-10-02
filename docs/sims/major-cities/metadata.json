@@ -1,0 +1,80 @@
+{
+  "title": "Major US Cities",
+  "creator": "Dan McCreary",
+  "subject": ["Geography", "Human Geography", "Cities", "Population"],
+  "description": "Interactive map of the 20 largest US cities. Circles are sized by 2020 Census population and colored by region. Students click a city for a fact card and use comparison mode to compare two cities side by side.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "gradeLevel": ["3", "4", "5", "6"],
+    "subjectArea": "Geography",
+    "topic": "Major Cities of the United States",
+    "learningObjectives": [
+      "Locate the 20 largest US cities on a map",
+      "Describe what makes each city unique",
+      "Compare the populations and regions of two cities"
+    ],
+    "bloomsTaxonomy": "Understand",
+    "bloomVerbs": ["locate", "describe", "compare"],
+    "difficulty": "Beginner",
+    "duration": "10-15 minutes",
+    "prerequisites": [
+      "Can find the regions of the United States on a map",
+      "Knows that population means the number of people who live in a place"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "Leaflet",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 674
+    },
+    "responsive": true,
+    "dependencies": ["Leaflet 1.9.4", "Natural Earth 110m state boundaries (GeoJSON)"],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": true
+    }
+  },
+  "search": {
+    "visualizationType": ["map", "chart"],
+    "keywords": ["major cities", "largest cities", "city population", "2020 Census", "New York", "Los Angeles", "Chicago", "Houston", "Phoenix", "compare cities", "proportional symbol map"]
+  },
+  "dataSources": [
+    {
+      "name": "2020 United States Census, April 1, 2020 city population counts",
+      "publisher": "U.S. Census Bureau",
+      "url": "https://www.census.gov/data/tables/time-series/demo/popest/2020s-total-cities-and-towns.html"
+    },
+    {
+      "name": "Natural Earth populated places and state boundaries",
+      "publisher": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/"
+    }
+  ],
+  "pedagogical": {
+    "bloomsTaxonomy": ["Understand"],
+    "pattern": "click-to-reveal fact cards with side-by-side comparison",
+    "teachingStrategy": "Students read concrete facts about each city and use a comparison view that states the population ratio and regions in a sentence.",
+    "keyQuestions": [
+      "Where are the largest cities in the United States?",
+      "What makes this city different from the others?",
+      "How many times larger is one city than another?"
+    ],
+    "commonMisconceptions": [
+      "The largest city in a state is always its capital.",
+      "A city's population and its metro area population are the same number.",
+      "City rankings never change."
+    ],
+    "assessmentOpportunities": [
+      "Student describes a city by region, size, and what it is known for",
+      "Student states which of two cities has more people and about how many times more"
+    ]
+  },
+  "chapter": "10-human-geography"
+}

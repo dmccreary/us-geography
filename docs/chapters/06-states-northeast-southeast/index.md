@@ -273,7 +273,7 @@ Virginia's landscape includes:
 
 #### Diagram: Northeast and Southeast Regions
 
-<iframe src="../../sims/eastern-regions/main.html" width="100%" height="500px" scrolling="no" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
+<iframe src="../../sims/northeast-southeast/main.html" width="100%" height="500px" scrolling="no" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
 
 <details markdown="1">
 <summary>Eastern US Regions Interactive Map
