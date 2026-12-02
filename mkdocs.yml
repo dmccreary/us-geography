@@ -69,7 +69,9 @@ nav:
     - Lat/Long Grid: sims/lat-long-grid/index.md
     - Locate USA: sims/locate-usa/index.md
     - Major Rivers: sims/major-rivers/index.md
+    - Major US Cities: sims/major-cities/index.md
     - Map Types Compare: sims/map-types-compare/index.md
+    - Midwest and Southern States: sims/central-states/index.md
     - Midwest States: sims/midwest-states/index.md
     - Mountain States: sims/mountain-states/index.md
     - National Parks: sims/national-parks/index.md
@@ -79,12 +81,14 @@ nav:
     - Population Density: sims/population-density/index.md
     - Precipitation Map: sims/precipitation-map/index.md
     - Rocky Mountains: sims/rocky-mountains/index.md
+    - State Borders: sims/state-borders/index.md
     - State Capitals: sims/capitals/index.md
     - Time Zones: sims/time-zones/index.md
     - Tornado Alley: sims/tornado-alley/index.md
     - Transportation Networks: sims/transportation-networks/index.md
     - US Oceans: sims/us-oceans/index.md
     - US State Quality Map: sims/us-state-quality-map/index.md
+    - US States Completion Map: sims/remaining-states/index.md
     - US Water Features: sims/us-water-features/index.md
     - Weather vs Climate: sims/weather-climate/index.md
   

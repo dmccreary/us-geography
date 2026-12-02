@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>US States Completion Map using Leaflet</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="remaining-states-data.js"></script>
+    <script src="remaining-states.js"></script>
+</head>
+<body>
+    <main>
+        <h2>US States Completion Map</h2>
+        <div class="subtitle">Explore all 50 states and their capitals, then test yourself</div>
+
+        <div id="map"></div>
+
+        <!-- Explore mode: facts about the state that was clicked -->
+        <div class="info-strip" id="infoStrip"></div>
+
+        <!-- Quiz mode: question, feedback, and stars -->
+        <div class="quiz-panel hidden" id="quizPanel">
+            <div class="quiz-header">
+                <div class="quiz-progress" id="quizProgress">Question 1 of 10</div>
+                <div class="stars-display" id="starsDisplay"></div>
+            </div>
+            <div class="quiz-question" id="quizQuestion"></div>
+            <div class="quiz-feedback" id="quizFeedback"></div>
+        </div>
+
+        <div class="progress-row" id="progressRow">
+            <span class="progress-label" id="progressLabel">States explored: 0 of 50</span>
+            <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+        </div>
+
+        <div class="controls-container">
+            <button id="exploreBtn" class="control-btn active">Explore</button>
+            <button id="quizBtn" class="control-btn">Quiz Me!</button>
+            <span class="control-divider"></span>
+            <span class="control-label">Zoom to:</span>
+            <button id="viewLower48Btn" class="control-btn view-btn">Lower 48</button>
+            <button id="viewNortheastBtn" class="control-btn view-btn">Northeast</button>
+            <button id="viewAlaskaBtn" class="control-btn view-btn">Alaska</button>
+            <button id="viewHawaiiBtn" class="control-btn view-btn">Hawaii</button>
+            <span class="control-divider"></span>
+            <button id="resetBtn" class="control-btn">Reset</button>
+        </div>
+
+        <div class="legend-container">
+            <div class="legend-items" id="legendItems"></div>
+        </div>
+
+        <div class="hover-instruction" id="instruction">Hover over a state to see its name. Click on a state to learn about it.</div>
+    </main>
+    <br/>
+    <a href=".">Back to Lesson Plan</a>
+</body>
+</html>

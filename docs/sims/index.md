@@ -103,11 +103,23 @@ Interactive Micro Simulations to help students learn US Geography fundamentals.
 
     Interactive map showing the major river systems of the United States.
 
+-   **[Major US Cities](./major-cities/index.md)**
+
+    ![Major US Cities](./major-cities/major-cities.png)
+
+    Interactive map of the 20 largest US cities with circles sized by population, fact cards, and a side-by-side comparison mode.
+
 -   **[Map Types Compare](./map-types-compare/index.md)**
 
     ![Map Types Compare](./map-types-compare/map-types-compare.png)
 
     Interactive comparison of political and physical map types.
+
+-   **[Midwest and Southern States](./central-states/index.md)**
+
+    ![Midwest and Southern States](./central-states/central-states.png)
+
+    Interactive map of 20 Midwest and Southern states with region, farming, and river views and a tool for comparing two states.
 
 -   **[Midwest States](./midwest-states/index.md)**
 
@@ -163,6 +175,12 @@ Interactive Micro Simulations to help students learn US Geography fundamentals.
 
     Interactive map showing the Rocky Mountain range, major peaks, and the Continental Divide.
 
+-   **[State Borders](./state-borders/index.md)**
+
+    ![State Borders](./state-borders/state-borders.png)
+
+    Interactive map that colors every state border as a river, lake, mountain, or straight-line border and explains why each border is there.
+
 -   **[State Capitals Quiz](./capitals/index.md)**
 
     ![State Capitals Quiz](./capitals/capitals.jpg)
@@ -198,6 +216,12 @@ Interactive Micro Simulations to help students learn US Geography fundamentals.
     ![US State Quality Map](./us-state-quality-map/us-state-quality-map.png)
 
     Interactive choropleth map grading all 50 US states on 8 quality of life metrics including income, education, health, crime, and housing costs.
+
+-   **[US States Completion Map](./remaining-states/index.md)**
+
+    ![US States Completion Map](./remaining-states/remaining-states.png)
+
+    Interactive map of all 50 states with capitals, regions, key facts, a progress tracker, and a find-the-state quiz.
 
 -   **[US Water Features](./us-water-features/index.md)**
 

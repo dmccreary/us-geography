@@ -1,0 +1,69 @@
+{
+  "title": "State Borders",
+  "creator": "Dan McCreary",
+  "subject": ["Geography", "State Borders", "Political Geography", "Rivers", "Latitude and Longitude"],
+  "description": "Interactive map that colors every US state border by type: river, lake, mountain, or straight line. Students toggle natural and straight-line borders, click any border to learn why it is there, visit special places such as the Four Corners, and take a classification quiz.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "gradeLevel": ["3", "4", "5", "6"],
+    "subjectArea": "Geography",
+    "topic": "State Borders",
+    "learningObjectives": [
+      "Distinguish natural borders from straight-line borders",
+      "Classify a state border as a river, lake, mountain, or straight-line border",
+      "Explain why a state border is located where it is",
+      "Describe how borders in the East differ from borders in the West"
+    ],
+    "bloomsTaxonomy": "Analyze",
+    "bloomVerbs": ["distinguish", "explain", "classify"],
+    "difficulty": "Intermediate",
+    "duration": "15-20 minutes",
+    "prerequisites": [
+      "Knows that a border is the line where one state ends and another begins",
+      "Has seen lines of latitude and longitude on a map"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "Leaflet",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 640
+    },
+    "responsive": true,
+    "dependencies": ["Leaflet 1.9.4", "Natural Earth 110m state boundaries (GeoJSON)"],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "search": {
+    "visualizationType": ["map", "quiz"],
+    "keywords": ["state borders", "natural borders", "straight-line borders", "river borders", "Four Corners", "Mason-Dixon Line", "latitude", "longitude", "Mississippi River", "Rio Grande"]
+  },
+  "pedagogical": {
+    "bloomsTaxonomy": ["Analyze"],
+    "pattern": "layer toggles for pattern finding, with a classification quiz",
+    "teachingStrategy": "Students switch border types on and off to find the East-West pattern, read the reason behind individual borders, and then classify borders by their shape.",
+    "keyQuestions": [
+      "Which borders follow nature, and which were drawn by people?",
+      "Why does the West have so many straight borders?",
+      "Why was this border placed here?"
+    ],
+    "commonMisconceptions": [
+      "All state borders follow rivers or mountains.",
+      "Straight borders were picked at random. Most follow a line of latitude or longitude chosen by lawmakers.",
+      "A state's shape has always been the same. Many borders changed as territories became states."
+    ],
+    "assessmentOpportunities": [
+      "Six-question natural or straight-line quiz score",
+      "Student explanation of why one chosen border is where it is"
+    ]
+  },
+  "chapter": "09-regions-and-boundaries"
+}

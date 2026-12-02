@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="schema" content="https://dmccreary.github.io/intelligent-textbooks/ns/microsim/v1">
+    <title>Major US Cities using Leaflet</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="major-cities-data.js"></script>
+    <script src="major-cities.js"></script>
+</head>
+<body>
+    <main>
+        <h2>Major US Cities</h2>
+        <div class="subtitle">The 20 largest cities in the United States (2020 Census)</div>
+
+        <div class="stage">
+            <div id="map"></div>
+            <div class="rank-panel">
+                <div class="rank-title">Cities by Population</div>
+                <div id="rankList"></div>
+            </div>
+        </div>
+
+        <div class="info-area" id="infoArea"></div>
+
+        <div class="controls-container">
+            <button id="compareBtn" class="control-btn">Compare Two Cities</button>
+            <button id="resetBtn" class="control-btn">Reset</button>
+        </div>
+
+        <div class="legend-container">
+            <div class="legend-items" id="legendItems"></div>
+        </div>
+
+        <div class="hover-instruction" id="instruction">Hover over a circle to see the city name. Click a circle or a name in the list to learn about the city.</div>
+    </main>
+    <br/>
+    <a href=".">Back to Lesson Plan</a>
+</body>
+</html>

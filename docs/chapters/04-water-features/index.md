@@ -108,7 +108,7 @@ The **Hudson River** flows through New York State past New York City to the Atla
 
 #### Diagram: Major US Rivers
 
-<iframe src="../../sims/us-rivers/main.html" width="100%" height="500px" scrolling="no" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
+<iframe src="../../sims/major-rivers/main.html" width="100%" height="500px" scrolling="no" style="border: 1px solid #ccc; border-radius: 8px;"></iframe>
 
 <details markdown="1">
 <summary>Major US Rivers Interactive Map

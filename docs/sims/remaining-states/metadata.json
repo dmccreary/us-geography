@@ -1,0 +1,67 @@
+{
+  "title": "US States Completion Map",
+  "creator": "Dan McCreary",
+  "subject": ["Geography", "US States", "State Capitals", "US Regions"],
+  "description": "Interactive map of all 50 states. Students click each state to see its name, capital, region, and a key fact, track how many states they have explored, and take a quiz that asks them to find a state from its name or its capital.",
+  "date": "2026-10-01",
+  "type": "Interactive Simulation",
+  "format": "text/html",
+  "language": "en",
+  "rights": "CC BY-NC-SA 4.0",
+  "educational": {
+    "gradeLevel": ["3", "4", "5", "6"],
+    "subjectArea": "Geography",
+    "topic": "The 50 States and Their Capitals",
+    "learningObjectives": [
+      "Identify all 50 states on a United States map",
+      "Locate the capital city of each state",
+      "Name the region each state belongs to"
+    ],
+    "bloomsTaxonomy": "Remember",
+    "bloomVerbs": ["identify", "locate", "name"],
+    "difficulty": "Beginner",
+    "duration": "15-20 minutes",
+    "prerequisites": [
+      "Has read about the states in the earlier chapters",
+      "Knows that every state has one capital city"
+    ],
+    "standards": []
+  },
+  "technical": {
+    "framework": "Leaflet",
+    "version": "1.0",
+    "canvasDimensions": {
+      "width": "responsive",
+      "height": 640
+    },
+    "responsive": true,
+    "dependencies": ["Leaflet 1.9.4", "Natural Earth 110m state boundaries (GeoJSON)"],
+    "accessibility": {
+      "hasAltText": false,
+      "keyboardNavigable": false
+    }
+  },
+  "search": {
+    "visualizationType": ["map", "quiz"],
+    "keywords": ["50 states", "state capitals", "US map", "regions", "state quiz", "find the state", "progress tracker"]
+  },
+  "pedagogical": {
+    "bloomsTaxonomy": ["Remember"],
+    "pattern": "click-to-reveal labeling with a recall quiz",
+    "teachingStrategy": "Self-paced exploration with a visible progress tracker, followed by retrieval practice in a find-the-state quiz.",
+    "keyQuestions": [
+      "Can you find every state in a region?",
+      "Which state has this capital city?",
+      "Is the capital always the largest city in the state?"
+    ],
+    "commonMisconceptions": [
+      "The capital is always the largest city in a state.",
+      "Washington, DC is a state."
+    ],
+    "assessmentOpportunities": [
+      "Ten-question quiz score",
+      "Number of states explored on the progress bar"
+    ]
+  },
+  "chapter": "09-regions-and-boundaries"
+}
