@@ -1,8 +1,10 @@
 ---
 title: Landform Comparison
 description: Interactive visualization comparing mountains, hills, plateaus, valleys, and plains to understand different landforms
-image: landform-comparison.png
+image: sims/landform-comparison/landform-comparison.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Landform Comparison

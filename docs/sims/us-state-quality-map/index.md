@@ -1,8 +1,10 @@
 ---
 title: US State Quality of Life Index Map
 description: Interactive choropleth map grading all 50 US states on 8 quality of life metrics including income, education, health, crime, and housing costs.
-image: /sims/us-state-quality-map/us-state-quality-map.png
+image: sims/us-state-quality-map/us-state-quality-map.png
 og:image: /sims/us-state-quality-map/us-state-quality-map.png
+social:
+   cards: false
 ---
 
 # US State Quality of Life Index Map

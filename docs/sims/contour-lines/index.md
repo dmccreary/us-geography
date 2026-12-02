@@ -1,8 +1,10 @@
 ---
 title: Understanding Contour Lines
 description: Interactive 3D terrain and 2D contour map visualization
-image: contour-lines.png
+image: sims/contour-lines/contour-lines.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Understanding Contour Lines

@@ -37,21 +37,17 @@ to the @docs/sims/index.md for this microsim
            at border America - Atlantic, Pacific, Gulf of Mexico,        
            and Arctic.                                                   
       195                                                                
-      196 +-   **[US State Quality Map](./us-state-quality-map/ind       
-          +ex.md)**                                                      
+      196 +-   **[US State Quality Map](../sims/us-state-quality-map/index.md)**
       197 +                                                              
-      198 +    ![US State Quality Map](./us-state-quality-map/us-s       
-          +tate-quality-map.png)                                         
+      198 +    ![US State Quality Map](../sims/us-state-quality-map/us-state-quality-map.png)
       199 +                                                              
       200 +    Interactive choropleth map grading all 50 US states       
           + on 8 quality of life metrics including income, educati       
           +on, health, crime, and housing costs.                         
       201 +                                                              
-      202  -   **[US Water Features](./us-water-features/index.md)       
-           **                                                            
+      202  -   **[US Water Features](../sims/us-water-features/index.md)**
       203                                                                
-      204      ![US Water Features](./us-water-features/us-water-f       
-           eatures.png)                                                  
+      204      ![US Water Features](../sims/us-water-features/us-water-features.png)
         
   Done. I added the US State Quality Map microsim to both files in       
   alphabetical order:                                                    

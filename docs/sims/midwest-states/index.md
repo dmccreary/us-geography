@@ -1,8 +1,10 @@
 ---
 title: Midwest States
 description: Interactive map of the Midwest region showing states, capitals, and the Great Lakes
-image: midwest-states.png
+image: sims/midwest-states/midwest-states.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Midwest States

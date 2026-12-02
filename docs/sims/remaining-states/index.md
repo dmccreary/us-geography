@@ -1,7 +1,7 @@
 ---
 title: US States Completion Map
 description: Interactive map of all 50 states where students click each state to see its name, capital, region, and a key fact, track how many states they have explored, and take a find-the-state quiz.
-image: /sims/remaining-states/remaining-states.png
+image: sims/remaining-states/remaining-states.png
 og:image: /sims/remaining-states/remaining-states.png
 twitter:image: /sims/remaining-states/remaining-states.png
 social:

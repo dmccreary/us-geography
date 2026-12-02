@@ -1,8 +1,10 @@
 ---
 title: American Landmarks
 description: Interactive map showing famous American landmarks including monuments, bridges, historic sites, and natural wonders
-image: landmarks.png
+image: sims/landmarks/landmarks.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # American Landmarks

@@ -1,8 +1,10 @@
 ---
 title: Rocky Mountains
 description: Interactive map showing the Rocky Mountain range, major peaks, and the Continental Divide
-image: rocky-mountains.png
+image: sims/rocky-mountains/rocky-mountains.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Rocky Mountains

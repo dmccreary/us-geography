@@ -1,8 +1,10 @@
 ---
 title: Bird's Eye View Comparison
 description: Interactive comparison showing how maps represent places from above by matching 3D objects to their 2D map symbols
-image: birds-eye-view.png
+image: sims/birds-eye-view/birds-eye-view.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Bird's Eye View Comparison

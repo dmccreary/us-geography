@@ -1,8 +1,10 @@
 ---
 title: US Rivers and Lakes
 description: Interactive map showing major rivers and the Great Lakes of the United States
-image: us-water-features.png
+image: sims/us-water-features/us-water-features.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Rivers and Lakes of the United States

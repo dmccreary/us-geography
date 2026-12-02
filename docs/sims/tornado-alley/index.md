@@ -1,8 +1,10 @@
 ---
 title: Tornado Alley
 description: Interactive map showing where warm Gulf air meets cold Canadian air to create America's tornado zone
-image: tornado-alley.png
+image: sims/tornado-alley/tornado-alley.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Tornado Alley

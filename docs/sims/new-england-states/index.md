@@ -1,8 +1,10 @@
 ---
 title: New England States
 description: Interactive map of the six New England states showing capitals and regional features
-image: new-england-states.png
+image: sims/new-england-states/new-england-states.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # New England States

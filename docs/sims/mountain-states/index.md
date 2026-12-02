@@ -1,8 +1,10 @@
 ---
 title: Mountain States
 description: Interactive map of the Rocky Mountain region showing states and national parks
-image: mountain-states.png
+image: sims/mountain-states/mountain-states.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Mountain States

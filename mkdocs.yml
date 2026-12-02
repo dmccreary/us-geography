@@ -91,6 +91,7 @@ nav:
     - US States Completion Map: sims/remaining-states/index.md
     - US Water Features: sims/us-water-features/index.md
     - Weather vs Climate: sims/weather-climate/index.md
+    - Shared Animations Library: sims/shared/animations/index.md
   
   - Instructors Guide:
     - Introduction: instructors-guide/index.md
@@ -102,6 +103,7 @@ nav:
     - Concept List: learning-graph/concept-list.md
     - Concept Taxonomy: learning-graph/concept-taxonomy.md
     - Quality Metrics: learning-graph/quality-metrics.md
+    - Glossary Quality Report: learning-graph/glossary-quality-report.md
     - Taxonomy Distribution: learning-graph/taxonomy-distribution.md
     - Book Metrics: learning-graph/book-metrics.md
     - Chapter Metrics: learning-graph/chapter-metrics.md
@@ -121,6 +123,7 @@ nav:
 
 theme:
   name: material
+  variant: classic
   logo: img/logo-no-text.png
   favicon: img/favicon.ico
   palette:
@@ -144,7 +147,13 @@ plugins:
   - social
 
 hooks:
-  - plugins/social_override.py
+  - hooks/mkdocs_serve_warning.py
+
+# Exclude scratch/TODO files from build/search/sitemap on both builders.
+exclude_docs: |
+  **/*TODO*.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
 
 markdown_extensions:
   - meta

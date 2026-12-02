@@ -1,8 +1,10 @@
 ---
 title: Locating the United States
 description: Interactive map showing the position of the United States relative to neighboring countries and oceans
-image: locate-usa.png
+image: sims/locate-usa/locate-usa.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Locating the United States

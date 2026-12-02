@@ -1,8 +1,10 @@
 ---
 title: Northeast and Southeast Regions
 description: Interactive map comparing the Northeast and Southeast US regions with major cities and state information
-image: northeast-southeast.png
+image: sims/northeast-southeast/northeast-southeast.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Northeast and Southeast Regions

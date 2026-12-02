@@ -1,7 +1,7 @@
 ---
 title: State Borders
 description: Interactive map that colors every US state border by type - river, lake, mountain, or straight line - so students can tell natural borders from straight-line borders and learn why each border is where it is.
-image: /sims/state-borders/state-borders.png
+image: sims/state-borders/state-borders.png
 og:image: /sims/state-borders/state-borders.png
 twitter:image: /sims/state-borders/state-borders.png
 social:

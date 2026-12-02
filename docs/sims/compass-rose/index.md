@@ -1,7 +1,7 @@
 ---
 title: Interactive Compass Rose
 description: An interactive compass rose MicroSim where students identify and apply cardinal and intermediate directions through explore and quiz modes.
-image: /sims/compass-rose/compass-rose.png
+image: sims/compass-rose/compass-rose.png
 og:image: /sims/compass-rose/compass-rose.png
 twitter:image: /sims/compass-rose/compass-rose.png
 quality_score: 85

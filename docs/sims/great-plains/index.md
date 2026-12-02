@@ -1,8 +1,10 @@
 ---
 title: Great Plains Cross-Section
 description: Interactive visualization showing an elevation cross-section from the Rocky Mountains to the Mississippi River
-image: great-plains.png
+image: sims/great-plains/great-plains.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Great Plains Cross-Section

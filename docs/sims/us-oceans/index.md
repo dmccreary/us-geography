@@ -1,8 +1,10 @@
 ---
 title: Oceans Surrounding the US
 description: Interactive map showing the four bodies of water that border America - Atlantic, Pacific, Gulf of Mexico, and Arctic
-image: us-oceans.png
+image: sims/us-oceans/us-oceans.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Oceans Surrounding the US

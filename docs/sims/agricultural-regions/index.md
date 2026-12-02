@@ -1,8 +1,10 @@
 ---
 title: US Agricultural Regions
 description: Interactive map showing America's major farming regions including the Corn Belt, Wheat Belt, Cotton Belt, Dairy Belt, and fruit/vegetable regions
-image: agricultural-regions.png
+image: sims/agricultural-regions/agricultural-regions.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # US Agricultural Regions

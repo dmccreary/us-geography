@@ -1,8 +1,10 @@
 ---
 title: US Time Zones
 description: Interactive map showing the four continental US time zones with synchronized clocks
-image: time-zones.png
+image: sims/time-zones/time-zones.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # US Time Zones

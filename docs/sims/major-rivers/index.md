@@ -1,8 +1,10 @@
 ---
 title: Major US Rivers
 description: Interactive map showing the major river systems of the United States
-image: major-rivers.png
+image: sims/major-rivers/major-rivers.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Major US Rivers

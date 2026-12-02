@@ -1,8 +1,10 @@
 ---
 title: Alaska and Hawaii
 description: Interactive map exploring America's two non-contiguous states with geographic features and quiz mode
-image: alaska-hawaii.png
+image: sims/alaska-hawaii/alaska-hawaii.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Alaska and Hawaii

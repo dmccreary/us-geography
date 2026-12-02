@@ -1,8 +1,10 @@
 ---
 title: Political vs Physical Maps
 description: Interactive comparison of political and physical map types
-image: map-types-compare.png
+image: sims/map-types-compare/map-types-compare.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Political vs Physical Maps

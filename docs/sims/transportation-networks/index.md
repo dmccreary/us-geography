@@ -1,8 +1,10 @@
 ---
 title: US Transportation Networks
 description: Interactive map showing highways, railroads, airports, and ports that connect America
-image: transportation-networks.png
+image: sims/transportation-networks/transportation-networks.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # US Transportation Networks

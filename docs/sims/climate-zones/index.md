@@ -1,8 +1,10 @@
 ---
 title: US Climate Zones
 description: Interactive map showing different climate regions across America from subarctic to tropical
-image: climate-zones.png
+image: sims/climate-zones/climate-zones.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # US Climate Zones

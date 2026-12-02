@@ -1,8 +1,10 @@
 ---
 title: Learning Graph Viewer
 description: Interactive network visualization to explore the concept dependency graph for the US Geography course
-image: graph-viewer.png
+image: sims/graph-viewer/graph-viewer.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Learning Graph Viewer

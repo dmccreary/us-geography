@@ -1,8 +1,10 @@
 ---
 title: US Population Density
 description: Interactive choropleth map showing population density by state
-image: population-density.png
+image: sims/population-density/population-density.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # US Population Density

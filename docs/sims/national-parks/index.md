@@ -1,8 +1,10 @@
 ---
 title: US National Parks
 description: Interactive map showing America's natural treasures including mountain, canyon, forest, coastal, and volcanic parks
-image: national-parks.png
+image: sims/national-parks/national-parks.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # US National Parks

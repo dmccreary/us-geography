@@ -1,8 +1,10 @@
 ---
 title: Weather vs Climate
 description: Interactive comparison showing the difference between daily weather variation and long-term climate patterns
-image: weather-climate.png
+image: sims/weather-climate/weather-climate.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Weather vs Climate

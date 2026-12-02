@@ -1,8 +1,10 @@
 ---
 title: US Precipitation Map
 description: Interactive choropleth map showing average annual precipitation by state
-image: precipitation-map.png
+image: sims/precipitation-map/precipitation-map.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # US Precipitation Map

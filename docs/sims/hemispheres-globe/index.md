@@ -1,8 +1,10 @@
 ---
 title: Earth's Hemispheres Interactive Globe
 description: Interactive world map showing how the Earth is divided into four hemispheres by the Equator and Prime Meridian
-image: hemispheres-globe.png
+image: sims/hemispheres-globe/hemispheres-globe.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Earth's Hemispheres Interactive Globe

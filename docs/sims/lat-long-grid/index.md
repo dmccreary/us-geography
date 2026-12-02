@@ -1,8 +1,10 @@
 ---
 title: Latitude and Longitude Grid
 description: Interactive world map for learning to locate places using latitude and longitude coordinates
-image: lat-long-grid.png
+image: sims/lat-long-grid/lat-long-grid.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Latitude and Longitude Grid

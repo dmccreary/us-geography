@@ -1,7 +1,7 @@
 ---
 title: Midwest and Southern States
 description: Interactive map of 20 Midwest and Southern states where students switch between region, farming, and river views and compare any two states side by side.
-image: /sims/central-states/central-states.png
+image: sims/central-states/central-states.png
 og:image: /sims/central-states/central-states.png
 twitter:image: /sims/central-states/central-states.png
 social:

@@ -1,7 +1,7 @@
 ---
 title: Major US Cities
 description: Interactive map of the 20 largest US cities with circles sized by population, a ranked list, fact cards for each city, and a side-by-side comparison mode.
-image: /sims/major-cities/major-cities.png
+image: sims/major-cities/major-cities.png
 og:image: /sims/major-cities/major-cities.png
 twitter:image: /sims/major-cities/major-cities.png
 social:

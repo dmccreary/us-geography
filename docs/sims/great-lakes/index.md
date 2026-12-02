@@ -1,8 +1,10 @@
 ---
 title: Great Lakes System
 description: Interactive map of the five Great Lakes with facts and quiz mode
-image: great-lakes.png
+image: sims/great-lakes/great-lakes.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Great Lakes System

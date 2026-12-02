@@ -1,8 +1,10 @@
 ---
 title: US Population Map
 description: Interactive choropleth map showing population and population density by state
-image: population-by-state.png
+image: sims/population-by-state/population-by-state.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # US Population Map
